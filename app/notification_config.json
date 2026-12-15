@@ -1,0 +1,10 @@
+{
+    "thresholds": {
+        "P1": 0.7,
+        "P2": 0.5,
+        "P3": 0.7
+    },
+    "low_confidence_critical": "possible_critical",
+    "low_confidence_noncritical": "uncertain",
+    "threshold_selection": "Heuristic prototype configuration"
+}

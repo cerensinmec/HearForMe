@@ -1,0 +1,51 @@
+﻿class_name,class_id,label_tr,priority,priority_name,color,icon,message
+crying_baby,20,Bebek ağlaması,P1,Kritik,#DC2626,⚠️,Bebek ağlamasına benzer bir ses algılandı.
+clock_alarm,37,Alarm,P1,Kritik,#DC2626,⚠️,Alarm sesi algılandı.
+glass_breaking,39,Cam kırılması,P1,Kritik,#DC2626,⚠️,Cam kırılmasına benzer bir ses algılandı.
+siren,42,Siren,P1,Kritik,#DC2626,⚠️,Çevrenizde siren sesi algılandı.
+car_horn,43,Korna,P1,Kritik,#DC2626,⚠️,Çevrenizde araç kornası algılandı.
+dog,0,Köpek havlaması,P2,Dikkat,#D97706,🔔,Çevrenizde köpek havlaması algılandı.
+crackling_fire,12,Ateş çıtırtısı,P2,Dikkat,#D97706,🔔,Ateş çıtırtısına benzer bir ses algılandı.
+thunderstorm,19,Gök gürültüsü,P2,Dikkat,#D97706,🔔,Gök gürültüsü algılandı.
+footsteps,25,Ayak sesi,P2,Dikkat,#D97706,🔔,Ayak sesi algılandı.
+door_wood_knock,30,Kapı tıklaması,P2,Dikkat,#D97706,🔔,Kapı tıklamasına benzer bir ses algılandı.
+chainsaw,41,Motorlu testere,P2,Dikkat,#D97706,🔔,Motorlu testere sesi algılandı.
+engine,44,Motor sesi,P2,Dikkat,#D97706,🔔,Motor sesi algılandı.
+train,45,Tren,P2,Dikkat,#D97706,🔔,Tren sesi algılandı.
+fireworks,48,Havai fişek,P2,Dikkat,#D97706,🔔,Havai fişek sesi algılandı.
+hand_saw,49,El testeresi,P2,Dikkat,#D97706,🔔,Testere sesi algılandı.
+rooster,1,Horoz ötmesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Horoz ötmesi.
+pig,2,Domuz sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Domuz sesi.
+cow,3,İnek sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: İnek sesi.
+frog,4,Kurbağa sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Kurbağa sesi.
+cat,5,Kedi sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Kedi sesi.
+hen,6,Tavuk sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Tavuk sesi.
+insects,7,Böcek sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Böcek sesi.
+sheep,8,Koyun sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Koyun sesi.
+crow,9,Karga sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Karga sesi.
+rain,10,Yağmur,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Yağmur.
+sea_waves,11,Deniz dalgaları,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Deniz dalgaları.
+crickets,13,Cırcır böceği,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Cırcır böceği.
+chirping_birds,14,Kuş cıvıltısı,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Kuş cıvıltısı.
+water_drops,15,Su damlaması,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Su damlaması.
+wind,16,Rüzgâr,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Rüzgâr.
+pouring_water,17,Su dökülmesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Su dökülmesi.
+toilet_flush,18,Sifon sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Sifon sesi.
+sneezing,21,Hapşırma,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Hapşırma.
+clapping,22,Alkış,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Alkış.
+breathing,23,Nefes alma,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Nefes alma.
+coughing,24,Öksürme,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Öksürme.
+laughing,26,Gülme,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Gülme.
+brushing_teeth,27,Diş fırçalama,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Diş fırçalama.
+snoring,28,Horlama,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Horlama.
+drinking_sipping,29,İçecek içme,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: İçecek içme.
+mouse_click,31,Fare tıklaması,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Fare tıklaması.
+keyboard_typing,32,Klavye sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Klavye sesi.
+door_wood_creaks,33,Kapı gıcırtısı,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Kapı gıcırtısı.
+can_opening,34,Kutu açılması,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Kutu açılması.
+washing_machine,35,Çamaşır makinesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Çamaşır makinesi.
+vacuum_cleaner,36,Elektrikli süpürge,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Elektrikli süpürge.
+clock_tick,38,Saat tıklaması,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Saat tıklaması.
+helicopter,40,Helikopter,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Helikopter.
+church_bells,46,Çan sesi,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Çan sesi.
+airplane,47,Uçak,P3,Bilgi,#2563EB,ℹ️,Algılanan ses: Uçak.

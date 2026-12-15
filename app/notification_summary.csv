@@ -1,0 +1,6 @@
+status,count,notification_type
+critical_alert,7,Kritik bildirim
+possible_critical,4,Olası kritik ses
+attention_alert,3,Dikkat bildirimi
+information,0,Bilgilendirme
+uncertain,6,Belirsiz ses
