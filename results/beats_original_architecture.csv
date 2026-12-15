@@ -1,0 +1,8 @@
+Parameter,Value
+Encoder Layers,12.0
+Attention Heads,12.0
+Hidden Dimension,768.0
+FFN Dimension,3072.0
+Original Output Classes,527.0
+Total Parameters,90717055.0
+Parameter Size (MiB),346.06

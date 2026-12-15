@@ -1,0 +1,5 @@
+Model,Sample Count,Correct Predictions,Real-World Accuracy,Mean Confidence,Incorrect Predictions,ESC-50 Accuracy,Accuracy Difference (pp)
+Baseline CNN,16,8,0.5,0.55,8,0.7025,-20.25
+CNN + Gain,16,8,0.5,0.515625,8,0.725,-22.499999999999996
+AST,16,15,0.9375,0.756087941875,1,0.9325,0.5000000000000004
+BEATs,16,16,1.0,0.65222856875,0,0.965,3.500000000000003

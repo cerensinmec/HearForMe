@@ -1,0 +1,6 @@
+{
+    "completed_epochs": 16,
+    "best_epoch": 9,
+    "best_val_accuracy": 0.9675,
+    "training_time_sec": 926.1713209152222
+}

@@ -1,0 +1,13 @@
+Layer,Total Parameters,Trainable Parameters,Shared Frozen Parameters,Status
+1,7092244,0,3840,Frozen
+2,7092244,0,3840,Frozen
+3,7092244,0,3840,Frozen
+4,7092244,0,3840,Frozen
+5,7092244,0,3840,Frozen
+6,7092244,0,3840,Frozen
+7,7092244,0,3840,Frozen
+8,7092244,0,3840,Frozen
+9,7092244,7088404,3840,Partially Trainable
+10,7092244,7088404,3840,Partially Trainable
+11,7092244,7088404,3840,Partially Trainable
+12,7092244,7088404,3840,Partially Trainable

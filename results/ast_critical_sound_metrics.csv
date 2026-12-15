@@ -1,0 +1,15 @@
+,Value
+Critical Sample Count,11.0
+Exact Critical Classification Count,10.0
+Exact Critical Classification Accuracy,0.9090909090909091
+Critical Detection Count,11.0
+Missed Critical Sounds,0.0
+Critical Detection Recall,1.0
+Critical Detection Precision,1.0
+Critical Detection F1,1.0
+False Critical Alarms,0.0
+False Alarm Rate,0.0
+Background Sample Count,4.0
+Background False Alarms,0.0
+Background False Alarm Rate,0.0
+Noncritical Labeled False Alarms,0.0

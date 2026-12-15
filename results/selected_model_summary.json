@@ -1,0 +1,15 @@
+{
+    "selected_model": "BEATs",
+    "checkpoint": "/content/drive/MyDrive/HearForMe/models/beats_partial_finetuned.pt",
+    "test_accuracy": 0.965,
+    "macro_f1": 0.964610545972775,
+    "real_world_accuracy": 1.0,
+    "critical_recall": 1.0,
+    "exact_critical_accuracy": 1.0,
+    "false_alarm_rate": 0.0,
+    "gpu_inference_ms": 37.527671289990394,
+    "cpu_inference_ms": 642.4990428666813,
+    "model_size_mib": 344.7541627883911,
+    "selection_method": "Priority-based lexicographic ranking",
+    "selection_scope": "Research prototype evaluation"
+}

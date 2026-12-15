@@ -1,0 +1,14 @@
+{
+    "model": "BEATs",
+    "completed_epochs": 11,
+    "best_epoch": 4,
+    "best_val_accuracy": 0.9775,
+    "training_time_sec": 583.8076421160004,
+    "precision": "FP32",
+    "layerdrop": 0.0,
+    "batch_size": 8,
+    "trainable_parameters": 28392066,
+    "total_parameters": 90350242,
+    "peak_gpu_memory_gib": 1.8365936279296875,
+    "early_stopping_triggered": true
+}

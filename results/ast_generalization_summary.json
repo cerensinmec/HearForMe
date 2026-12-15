@@ -1,0 +1,16 @@
+{
+    "best_epoch": 9,
+    "train_accuracy": 1.0,
+    "validation_accuracy": 0.9675,
+    "test_accuracy": 0.9325,
+    "source_disjoint_accuracy": 0.9319899244332494,
+    "macro_f1": 0.931474619807437,
+    "top3_accuracy": 0.99,
+    "train_validation_gap_pp": 3.2499999999999973,
+    "train_test_gap_pp": 6.75,
+    "validation_test_gap_pp": 3.500000000000003,
+    "mean_correct_confidence": 0.7688420414924622,
+    "mean_incorrect_confidence": 0.33987879753112793,
+    "high_confidence_errors": 0,
+    "excluded_test_samples": 3
+}

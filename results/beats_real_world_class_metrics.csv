@@ -1,0 +1,8 @@
+sinif,sample_count,correct_count,accuracy,top3_accuracy,mean_confidence
+car_horn,2,2,1.0,1.0,0.8320292
+clock_alarm,2,2,1.0,1.0,0.46536487
+crying_baby,2,2,1.0,1.0,0.5993166
+dog,2,2,1.0,1.0,0.88742423
+door_wood_knock,3,3,1.0,1.0,0.32575414
+glass_breaking,2,2,1.0,1.0,0.8349501
+siren,3,3,1.0,1.0,0.7400749

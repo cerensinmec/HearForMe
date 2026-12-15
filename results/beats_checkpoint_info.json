@@ -1,0 +1,9 @@
+{
+    "checkpoint_name": "BEATs_iter3_plus_AS2M_finetuned_on_AS2M_cpt2.pt",
+    "checkpoint_url": "https://1drv.ms/u/s!AqeByhGUtINrgcpj8ujXH1YUtxooEg?e=E9Ncea",
+    "checkpoint_size_mib": 346.32233715057373,
+    "sha256": "e5815275a04b6885e7b8af63d120b29bffae2cd2225cf4915e1ec6d819d3022c",
+    "source_commit": "31c5b904ca1bf2afb4c234a6675c683a4e5fc7cd",
+    "source_dataset": "AudioSet",
+    "target_dataset": "ESC-50"
+}

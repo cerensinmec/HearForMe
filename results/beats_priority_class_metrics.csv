@@ -1,0 +1,8 @@
+,precision,recall,f1-score,support,correct,incorrect
+siren,1.0,1.0,1.0,8,8,0
+car_horn,1.0,1.0,1.0,8,8,0
+glass_breaking,1.0,1.0,1.0,8,8,0
+crying_baby,0.8888888888888888,1.0,0.9411764705882353,8,8,0
+clock_alarm,1.0,1.0,1.0,8,8,0
+door_wood_knock,1.0,1.0,1.0,8,8,0
+dog,1.0,1.0,1.0,8,8,0

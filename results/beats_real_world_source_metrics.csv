@@ -1,0 +1,3 @@
+kaynak,sample_count,correct_count,accuracy,top3_accuracy,mean_confidence
+gercek,12,12,1.0,1.0,0.6305936
+hoparlor,4,4,1.0,1.0,0.71713334

@@ -1,0 +1,4 @@
+filename,fold,target,category,esc10,src_file,take,sessizlik_orani
+5-209698-A-38.wav,5,38,clock_tick,True,209698,A,0.1136890951276102
+5-234879-A-1.wav,5,1,rooster,True,234879,A,0.5266821345707656
+5-234879-B-1.wav,5,1,rooster,True,234879,B,0.505800464037123

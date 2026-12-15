@@ -1,0 +1,81 @@
+dosya,sinif,kaynak,predicted_class,confidence,Model,is_labeled,correct,true_critical,predicted_critical
+Alarm1.m4a,clock_alarm,gercek,clock_alarm,0.66,Baseline CNN,True,True,True,True
+Alarm2.m4a,clock_alarm,gercek,siren,0.49,Baseline CNN,True,False,True,True
+Arkaplan1.m4a,arka_plan,gercek,crackling_fire,0.64,Baseline CNN,False,,False,False
+Arkaplan2.m4a,arka_plan,gercek,hen,0.36,Baseline CNN,False,,False,False
+Arkaplan3.m4a,arka_plan,gercek,pig,0.31,Baseline CNN,False,,False,False
+Arkaplan4.m4a,arka_plan,gercek,crackling_fire,0.55,Baseline CNN,False,,False,False
+Doorknock1.m4a,door_wood_knock,gercek,door_wood_knock,0.86,Baseline CNN,True,True,False,False
+Doorknock2.m4a,door_wood_knock,gercek,door_wood_knock,0.78,Baseline CNN,True,True,False,False
+Doorknock3.m4a,door_wood_knock,gercek,wind,0.24,Baseline CNN,True,False,False,False
+Korna1.m4a,car_horn,gercek,sheep,0.47,Baseline CNN,True,False,True,False
+Korna2.m4a,car_horn,gercek,hen,0.44,Baseline CNN,True,False,True,False
+Siren1.m4a,siren,gercek,vacuum_cleaner,0.64,Baseline CNN,True,False,True,False
+Siren2.m4a,siren,gercek,siren,0.9,Baseline CNN,True,True,True,True
+Siren3.m4a,siren,gercek,siren,0.33,Baseline CNN,True,True,True,True
+bebekaglama1.m4a,crying_baby,hoparlor,cat,0.57,Baseline CNN,True,False,True,False
+bebekaglama2.m4a,crying_baby,hoparlor,cat,0.32,Baseline CNN,True,False,True,False
+camkirilma1.m4a,glass_breaking,hoparlor,glass_breaking,0.96,Baseline CNN,True,True,True,True
+camkirilma2.m4a,glass_breaking,hoparlor,glass_breaking,0.5,Baseline CNN,True,True,True,True
+kopek1.m4a,dog,gercek,chirping_birds,0.17,Baseline CNN,True,False,False,False
+kopek2.m4a,dog,gercek,dog,0.47,Baseline CNN,True,True,False,False
+Alarm1.m4a,clock_alarm,gercek,clock_alarm,0.38,CNN + Gain,True,True,True,True
+Alarm2.m4a,clock_alarm,gercek,church_bells,0.27,CNN + Gain,True,False,True,False
+Arkaplan1.m4a,arka_plan,gercek,crackling_fire,0.62,CNN + Gain,False,,False,False
+Arkaplan2.m4a,arka_plan,gercek,insects,0.69,CNN + Gain,False,,False,False
+Arkaplan3.m4a,arka_plan,gercek,train,0.3,CNN + Gain,False,,False,False
+Arkaplan4.m4a,arka_plan,gercek,crackling_fire,0.68,CNN + Gain,False,,False,False
+Doorknock1.m4a,door_wood_knock,gercek,door_wood_knock,0.7,CNN + Gain,True,True,False,False
+Doorknock2.m4a,door_wood_knock,gercek,door_wood_knock,0.79,CNN + Gain,True,True,False,False
+Doorknock3.m4a,door_wood_knock,gercek,wind,0.33,CNN + Gain,True,False,False,False
+Korna1.m4a,car_horn,gercek,car_horn,0.45,CNN + Gain,True,True,True,True
+Korna2.m4a,car_horn,gercek,hen,0.71,CNN + Gain,True,False,True,False
+Siren1.m4a,siren,gercek,vacuum_cleaner,0.5,CNN + Gain,True,False,True,False
+Siren2.m4a,siren,gercek,siren,0.85,CNN + Gain,True,True,True,True
+Siren3.m4a,siren,gercek,cat,0.35,CNN + Gain,True,False,True,False
+bebekaglama1.m4a,crying_baby,hoparlor,cat,0.62,CNN + Gain,True,False,True,False
+bebekaglama2.m4a,crying_baby,hoparlor,cat,0.32,CNN + Gain,True,False,True,False
+camkirilma1.m4a,glass_breaking,hoparlor,glass_breaking,0.9,CNN + Gain,True,True,True,True
+camkirilma2.m4a,glass_breaking,hoparlor,glass_breaking,0.46,CNN + Gain,True,True,True,True
+kopek1.m4a,dog,gercek,chirping_birds,0.26,CNN + Gain,True,False,False,False
+kopek2.m4a,dog,gercek,dog,0.36,CNN + Gain,True,True,False,False
+Alarm1.m4a,clock_alarm,gercek,clock_alarm,0.8508371,AST,True,True,True,True
+Alarm2.m4a,clock_alarm,gercek,clock_alarm,0.29481235,AST,True,True,True,True
+Arkaplan1.m4a,arka_plan,gercek,crackling_fire,0.12937795,AST,False,,False,False
+Arkaplan2.m4a,arka_plan,gercek,laughing,0.6715707,AST,False,,False,False
+Arkaplan3.m4a,arka_plan,gercek,laughing,0.28896102,AST,False,,False,False
+Arkaplan4.m4a,arka_plan,gercek,crackling_fire,0.8589188,AST,False,,False,False
+Doorknock1.m4a,door_wood_knock,gercek,door_wood_knock,0.5935145,AST,True,True,False,False
+Doorknock2.m4a,door_wood_knock,gercek,door_wood_knock,0.8622486,AST,True,True,False,False
+Doorknock3.m4a,door_wood_knock,gercek,door_wood_knock,0.44864556,AST,True,True,False,False
+Korna1.m4a,car_horn,gercek,car_horn,0.7759727,AST,True,True,True,True
+Korna2.m4a,car_horn,gercek,car_horn,0.88376826,AST,True,True,True,True
+Siren1.m4a,siren,gercek,siren,0.8347612,AST,True,True,True,True
+Siren2.m4a,siren,gercek,siren,0.8146151,AST,True,True,True,True
+Siren3.m4a,siren,gercek,car_horn,0.51246953,AST,True,False,True,True
+bebekaglama1.m4a,crying_baby,hoparlor,crying_baby,0.85879886,AST,True,True,True,True
+bebekaglama2.m4a,crying_baby,hoparlor,crying_baby,0.92770046,AST,True,True,True,True
+camkirilma1.m4a,glass_breaking,hoparlor,glass_breaking,0.8896706,AST,True,True,True,True
+camkirilma2.m4a,glass_breaking,hoparlor,glass_breaking,0.80862796,AST,True,True,True,True
+kopek1.m4a,dog,gercek,dog,0.84564215,AST,True,True,False,False
+kopek2.m4a,dog,gercek,dog,0.89532214,AST,True,True,False,False
+Alarm1.m4a,clock_alarm,gercek,clock_alarm,0.6789201,BEATs,True,True,True,True
+Alarm2.m4a,clock_alarm,gercek,clock_alarm,0.25180963,BEATs,True,True,True,True
+Arkaplan1.m4a,arka_plan,gercek,mouse_click,0.39636704,BEATs,False,,False,False
+Arkaplan2.m4a,arka_plan,gercek,laughing,0.102755815,BEATs,False,,False,False
+Arkaplan3.m4a,arka_plan,gercek,train,0.068496265,BEATs,False,,False,False
+Arkaplan4.m4a,arka_plan,gercek,crackling_fire,0.5058153,BEATs,False,,False,False
+Doorknock1.m4a,door_wood_knock,gercek,door_wood_knock,0.2788838,BEATs,True,True,False,False
+Doorknock2.m4a,door_wood_knock,gercek,door_wood_knock,0.34251904,BEATs,True,True,False,False
+Doorknock3.m4a,door_wood_knock,gercek,door_wood_knock,0.35585958,BEATs,True,True,False,False
+Korna1.m4a,car_horn,gercek,car_horn,0.79447246,BEATs,True,True,True,True
+Korna2.m4a,car_horn,gercek,car_horn,0.869586,BEATs,True,True,True,True
+Siren1.m4a,siren,gercek,siren,0.7175833,BEATs,True,True,True,True
+Siren2.m4a,siren,gercek,siren,0.9051902,BEATs,True,True,True,True
+Siren3.m4a,siren,gercek,siren,0.59745103,BEATs,True,True,True,True
+bebekaglama1.m4a,crying_baby,hoparlor,crying_baby,0.72936285,BEATs,True,True,True,True
+bebekaglama2.m4a,crying_baby,hoparlor,crying_baby,0.46927035,BEATs,True,True,True,True
+camkirilma1.m4a,glass_breaking,hoparlor,glass_breaking,0.82615536,BEATs,True,True,True,True
+camkirilma2.m4a,glass_breaking,hoparlor,glass_breaking,0.8437449,BEATs,True,True,True,True
+kopek1.m4a,dog,gercek,dog,0.8628736,BEATs,True,True,False,False
+kopek2.m4a,dog,gercek,dog,0.9119749,BEATs,True,True,False,False
