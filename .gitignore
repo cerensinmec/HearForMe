@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Large data files
+data/processed/logmel.npy
+data/processed/waveforms_16k.npy
+
+# Large model weights
+models/ast_partial_finetuned.pt
+models/beats_partial_finetuned.pt
+checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
